@@ -95,14 +95,6 @@
 Sixth-Side/
 ├── index.html
 ├── README.md
-├── TEAM_GUIDE.md
-├── TEST_REPORT.md
-├── .gitignore
-│
-├── assets/
-│   ├── fonts/
-│   ├── icons/
-│   └── images/
 │
 ├── css/
 │   ├── common.css       # Общие стили, сетка, кнопки и адаптивность
