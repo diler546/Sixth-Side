@@ -1,0 +1,27 @@
+@page { size: A4; margin: 14mm 13mm; }
+@media print {
+  :root { color-scheme: light; }
+  html, body { width: 100%; min-width: 0; min-height: 0; background: #fff !important; color: #161a16 !important; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  body { font-size: 10pt; }
+  .no-print, .topbar, .sidebar, .app-footer, .toast, .skip-link, .section-heading, .final-actions { display: none !important; }
+  .app-shell { display: block; min-height: 0; }
+  .main-content { max-width: none; width: 100%; padding: 0; overflow: visible; }
+  .page-section { display: none !important; min-height: 0; padding: 0; margin: 0; animation: none !important; }
+  #final, #final[hidden] { display: block !important; }
+  #final .brandbook-document { max-width: none; margin: 0; border: 0; box-shadow: none; background: #fff !important; }
+  .brandbook-cover { min-height: 255mm; break-after: page; page-break-after: always; }
+  .brandbook-block { break-inside: avoid; page-break-inside: avoid; }
+  .brandbook-profile { break-after: page; page-break-after: always; }
+  .brandbook-identity { break-after: page; page-break-after: always; }
+  .brandbook-type { break-after: page; page-break-after: always; }
+  .brandbook-applications { break-after: auto; }
+  .brandbook-cover, .brandbook-block, .brandbook-endline { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  .brandbook-document, .brandbook-cover, .brandbook-block { color: var(--brand-text) !important; }
+  .poster-frame, .social-frame { box-shadow: none; }
+  .final-mockups { grid-template-columns: .85fr 1.15fr; }
+  .brand-poster, .brand-social, .final-poster-frame, .final-social-frame { break-inside: avoid; page-break-inside: avoid; }
+  .final-poster-frame .poster-art { min-height: 0; }
+  .final-social-frame .social-art { min-height: 0; }
+  button, input, textarea { display: none !important; }
+  * { animation: none !important; transition: none !important; }
+}
