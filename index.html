@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111613">
+  <meta name="description" content="Интерактивный брендбук закрытого клуба настольных игр «Шестая грань». Твой ход. Твои правила.">
+  <title>Шестая грань — интерактивный брендбук</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Oswald:wght@400;500;600;700&display=swap&subset=cyrillic" rel="stylesheet">
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/brief.css">
+  <link rel="stylesheet" href="css/identity.css">
+  <link rel="stylesheet" href="css/layouts.css">
+  <link rel="stylesheet" href="css/print.css">
+  <script type="module" src="js/core/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Перейти к содержимому</a>
+  <header class="topbar no-print">
+    <a class="wordmark" href="#home" aria-label="Шестая грань — на главную">
+      <span class="mini-mark" aria-hidden="true">⬡<i>✦</i></span>
+      <span><strong>ШЕСТАЯ ГРАНЬ</strong><small>PRIVATE BOARD GAME CLUB</small></span>
+    </a>
+    <div class="topbar-status"><span class="status-dot"></span> ЗАКРЫТЫЙ КЛУБ <span class="status-separator">/</span> <span id="move-counter">ХОДОВ: 0</span></div>
+    <div class="topbar-actions">
+      <button class="button button-quiet button-small" id="reset-button" type="button">Сбросить</button>
+      <button class="button button-primary button-small" id="random-style-button" type="button">Случайная партия <span aria-hidden="true">↗</span></button>
+    </div>
+  </header>
+
+  <div class="app-shell">
+    <aside class="sidebar no-print" aria-label="Навигация по брендбуку">
+      <div class="sidebar-label">СОДЕРЖАНИЕ <span>01—06</span></div>
+      <nav class="section-nav" id="section-nav">
+        <button class="nav-item active" data-target="home" aria-current="page" type="button"><span class="nav-number">00</span><span>Вход в клуб</span><span class="nav-arrow">↗</span></button>
+        <button class="nav-item" data-target="passport" type="button"><span class="nav-number">01</span><span>Паспорт клуба</span><span class="nav-arrow">↗</span></button>
+        <button class="nav-item" data-target="symbol" type="button"><span class="nav-number">02</span><span>Символ клуба</span><span class="nav-arrow">↗</span></button>
+        <button class="nav-item" data-target="colors" type="button"><span class="nav-number">03</span><span>Цветовой барабан</span><span class="nav-arrow">↗</span></button>
+        <button class="nav-item" data-target="type" type="button"><span class="nav-number">04</span><span>Буквенная колода</span><span class="nav-arrow">↗</span></button>
+        <button class="nav-item" data-target="table" type="button"><span class="nav-number">05</span><span>Игровой стол</span><span class="nav-arrow">↗</span></button>
+        <button class="nav-item" data-target="final" type="button"><span class="nav-number">06</span><span>Финальная партия</span><span class="nav-arrow">↗</span></button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="sidebar-rule"></div>
+        <span class="eyebrow">ПАМЯТКА ИГРОКА</span>
+        <p>Меняйте элементы бренда. Настройки сохраняются только в вашем браузере и не отправляются на сервер.</p>
+        <span class="sidebar-edition">THE SIXTH SIDE <span>© 2026</span></span>
+      </div>
+    </aside>
+
+    <main id="main-content" class="main-content" tabindex="-1">
+      <!-- HOME / CUBE -->
+      <section class="page-section home-section is-active" id="home" aria-labelledby="home-title">
+        <div class="home-heading">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-line"></span> ВАШЕ ПРИГЛАШЕНИЕ В ИГРУ</div>
+            <h1 id="home-title">Здесь начинается<br><em>ваша партия.</em></h1>
+            <p class="home-intro">Бренд — это правила игры. Выберите грань, чтобы собрать собственную идентичность клуба «Шестая грань».</p>
+          </div>
+          <div class="edition-stamp"><span>№</span><strong>06</strong><small>DESIGN<br>EDITION</small></div>
+        </div>
+        <div class="cube-stage-wrap">
+          <div class="cube-stage" id="cube-stage" aria-label="Интерактивный шестигранный кубик. Перетаскивайте для вращения.">
+            <div class="cube-shadow"></div>
+            <div class="cube" id="brand-cube">
+              <button class="cube-face face-front" data-face="0" type="button" aria-label="Открыть паспорт клуба"><span class="cube-face-no">01</span><span class="face-symbol">✦</span><span class="cube-face-name">ПАСПОРТ</span></button>
+              <button class="cube-face face-right" data-face="1" type="button" aria-label="Открыть символ клуба"><span class="cube-face-no">02</span><span class="face-symbol">⬡</span><span class="cube-face-name">СИМВОЛ</span></button>
+              <button class="cube-face face-back" data-face="2" type="button" aria-label="Открыть цветовой барабан"><span class="cube-face-no">03</span><span class="face-symbol">◉</span><span class="cube-face-name">БАРАБАН</span></button>
+              <button class="cube-face face-left" data-face="3" type="button" aria-label="Открыть буквенную колоду"><span class="cube-face-no">04</span><span class="face-symbol">Aa</span><span class="cube-face-name">КОЛОДА</span></button>
+              <button class="cube-face face-top" data-face="4" type="button" aria-label="Открыть игровой стол"><span class="cube-face-no">05</span><span class="face-symbol">▦</span><span class="cube-face-name">СТОЛ</span></button>
+              <button class="cube-face face-bottom" data-face="5" type="button" aria-label="Открыть финальную партию"><span class="cube-face-no">06</span><span class="face-symbol">♜</span><span class="cube-face-name">ФИНАЛ</span></button>
+            </div>
+          </div>
+          <div class="cube-instructions"><span class="mouse-icon">✣</span> ПЕРЕТАСКИВАЙТЕ, ЧТОБЫ ВРАЩАТЬ <span class="instruction-divider">/</span> НАЖМИТЕ НА ГРАНЬ, ЧТОБЫ ОТКРЫТЬ</div>
+          <div class="cube-controls">
+            <button class="button button-primary" id="roll-cube-button" type="button"><span class="dice-icon">⚄</span> Бросить кубик</button>
+          </div>
+        </div>
+        <div class="home-footerline"><span>THE SIXTH SIDE / BRAND IDENTITY SYSTEM</span><span>СЛУЧАЙ РЕШАЕТ НЕ ВСЁ <b>✦</b></span></div>
+      </section>
+
+      <!-- 01 PASSPORT -->
+      <section class="page-section" id="passport" aria-labelledby="passport-title" hidden>
+        <div class="section-heading"><div><div class="eyebrow">ГРАНЬ 01 <span>/</span> БРИФ</div><h2 id="passport-title">Паспорт <em>клуба.</em></h2><p>Заполните карточку участника. Это основа всей визуальной системы.</p></div><div class="section-index">01<span> / 06</span></div></div>
+        <div class="passport-layout">
+          <form class="panel passport-form" id="passport-form" novalidate>
+            <div class="panel-heading"><span class="eyebrow">ЛИЧНОЕ ДЕЛО № 006</span><span class="panel-seal">✦</span></div>
+            <label class="field-label" for="brand-name">Название бренда <span class="required-mark">*</span></label>
+            <input class="text-input" id="brand-name" name="name" maxlength="42" required value="Шестая грань" placeholder="Название клуба">
+            <small class="field-error" id="name-error" aria-live="polite"></small>
+            <label class="field-label" for="brand-slogan">Слоган <span class="required-mark">*</span></label>
+            <input class="text-input" id="brand-slogan" name="slogan" maxlength="72" required value="Твой ход. Твои правила." placeholder="Короткая фраза бренда">
+            <small class="field-error" id="slogan-error" aria-live="polite"></small>
+            <label class="field-label" for="brand-audience">Целевая аудитория</label>
+            <textarea class="text-input text-area" id="brand-audience" name="audience" rows="2" maxlength="180">Любители настольных игр</textarea>
+            <label class="field-label" for="brand-goal">Цель бренда</label>
+            <textarea class="text-input text-area" id="brand-goal" name="goal" rows="2" maxlength="180">Объединять людей за игровым столом</textarea>
+            <label class="field-label" for="brand-character">Характер бренда</label>
+            <input class="text-input" id="brand-character" name="character" maxlength="120" value="Загадочный, дерзкий, интеллектуальный">
+            <div class="form-footnote"><span>*</span> Обязательные поля. Изменения применяются сразу.</div>
+          </form>
+          <aside class="passport-preview panel panel-dark">
+            <div class="preview-topline"><span>THE SIXTH SIDE</span><span>MEMBER CARD / 01</span></div>
+            <div class="passport-crest" id="passport-logo"></div>
+            <div class="passport-preview-copy"><span class="eyebrow">PRIVATE BOARD GAME CLUB</span><h3 id="passport-name">Шестая грань</h3><p id="passport-slogan">Твой ход. Твои правила.</p></div>
+            <div class="passport-data-grid"><div><small>АУДИТОРИЯ</small><p id="passport-audience">Любители настольных игр</p></div><div><small>ХАРАКТЕР</small><p id="passport-character">Загадочный, дерзкий, интеллектуальный</p></div></div>
+            <div class="passport-card-bottom"><span>EST. MMXXVI</span><span>♜ &nbsp; MEMBER No. 006</span></div>
+          </aside>
+        </div>
+        <div class="section-footer"><span>01 / БРИФ И ПОЗИЦИОНИРОВАНИЕ</span><button class="text-link" data-next="symbol" type="button">К символу клуба <b>→</b></button></div>
+      </section>
+
+      <!-- 02 SYMBOL -->
+      <section class="page-section" id="symbol" aria-labelledby="symbol-title" hidden>
+        <div class="section-heading"><div><div class="eyebrow">ГРАНЬ 02 <span>/</span> ФИРМЕННЫЙ ЗНАК</div><h2 id="symbol-title">Символ <em>клуба.</em></h2><p>Выберите знак, который станет визуальной подписью вашей игровой комнаты.</p></div><div class="section-index">02<span> / 06</span></div></div>
+        <div class="logo-options" id="logo-options">
+          <button class="logo-option selected" data-logo="dice" type="button" aria-pressed="true"><span class="logo-art" data-logo-art="dice"></span><span class="logo-option-meta"><b>01 / ШЕСТИГРАННИК</b><small>Кубик с шестью точками</small></span><span class="choice-check">✓</span></button>
+          <button class="logo-option" data-logo="chip" type="button" aria-pressed="false"><span class="logo-art" data-logo-art="chip"></span><span class="logo-option-meta"><b>02 / ФИШКА</b><small>Круглый игровой жетон</small></span><span class="choice-check">✓</span></button>
+          <button class="logo-option" data-logo="orbit" type="button" aria-pressed="false"><span class="logo-art" data-logo-art="orbit"></span><span class="logo-option-meta"><b>03 / ОРБИТА</b><small>Знак из шести элементов</small></span><span class="choice-check">✓</span></button>
+        </div>
+        <div class="logo-showcase panel panel-dark"><div class="showcase-text"><span class="eyebrow">АКТИВНЫЙ ЗНАК</span><h3>Знак, который<br><em>объединяет.</em></h3><p>Минималистичная геометрия, узнаваемый силуэт и точная отсылка к игре. Один символ — во всех точках контакта с клубом.</p><div class="logo-spec"><span>01</span><span>MONOGRAM / EMBLEM</span><span>VECTOR SVG</span></div></div><div class="showcase-logo" id="logo-showcase"></div></div>
+        <div class="section-footer"><span>02 / ВИЗУАЛЬНЫЙ ИДЕНТИФИКАТОР</span><button class="text-link" data-next="colors" type="button">К цвету <b>→</b></button></div>
+      </section>
+
+      <!-- 03 COLORS -->
+      <section class="page-section" id="colors" aria-labelledby="colors-title" hidden>
+        <div class="section-heading"><div><div class="eyebrow">ГРАНЬ 03 <span>/</span> ЦВЕТОВАЯ СИСТЕМА</div><h2 id="colors-title">Цветовой <em>барабан.</em></h2><p>Шесть камор — шесть цветовых решений. Крутите механизм или соберите палитру вручную.</p></div><div class="section-index">03<span> / 06</span></div></div>
+        <div class="color-lab">
+          <div class="roulette-panel panel panel-dark">
+            <div class="panel-heading"><span class="eyebrow">CHROMATIC ROULETTE / 06</span><span class="tiny-status">READY TO SPIN</span></div>
+            <div class="roulette-wrap">
+              <div class="roulette-ring" id="roulette-ring" role="slider" tabindex="0" aria-label="Цветовой барабан. Перетаскивайте мышью или касанием. Для пошагового выбора используйте стрелки влево и вправо." aria-valuemin="0" aria-valuemax="5" aria-valuenow="0">
+                <div class="roulette-center"><span>✦</span><small>SPIN</small></div>
+                <div class="roulette-chambers" id="roulette-chambers"></div>
+              </div>
+              <div class="roulette-pointer" aria-hidden="true"><span></span></div>
+            </div>
+            <button class="button button-primary roulette-button" id="spin-roulette-button" type="button">Крутить барабан <span>↻</span></button>
+            <div class="roulette-result"><span>ВЫПАЛ ЦВЕТ</span><strong id="roulette-color-name">Старая латунь</strong><code id="roulette-color-hex">#B28A58</code><span class="result-swatch" id="roulette-color-swatch"></span></div>
+          </div>
+          <div class="palette-panel">
+            <div class="subsection-heading"><span class="eyebrow">ГОТОВЫЕ ПАЛИТРЫ</span><span class="muted-note">ВЫБЕРИТЕ НАСТРОЕНИЕ</span></div>
+            <div class="palette-list" id="palette-list">
+              <button class="palette-choice selected" data-palette="midnight" type="button"><span class="palette-swatches"><i></i><i></i><i></i></span><span><b>Полночь</b><small>Строгость и баланс</small></span><span class="palette-check">✓</span></button>
+              <button class="palette-choice" data-palette="red" type="button"><span class="palette-swatches"><i></i><i></i><i></i></span><span><b>Красная ставка</b><small>Риск и характер</small></span><span class="palette-check">✓</span></button>
+              <button class="palette-choice" data-palette="emerald" type="button"><span class="palette-swatches"><i></i><i></i><i></i></span><span><b>Изумрудный стол</b><small>Тишина и глубина</small></span><span class="palette-check">✓</span></button>
+            </div>
+            <div class="custom-colors panel">
+              <div class="subsection-heading"><span class="eyebrow">СВОЙ НАБОР</span><span class="muted-note">CUSTOM COLORS</span></div>
+              <div class="color-inputs">
+                <label class="color-input-row"><span>Фон</span><input id="custom-bg" type="color" value="#171B18"><code id="custom-bg-hex">#171B18</code></label>
+                <label class="color-input-row"><span>Текст</span><input id="custom-text" type="color" value="#EDE5D5"><code id="custom-text-hex">#EDE5D5</code></label>
+                <label class="color-input-row"><span>Акцент</span><input id="custom-accent" type="color" value="#B88A52"><code id="custom-accent-hex">#B88A52</code></label>
+              </div>
+              <p class="contrast-warning" id="contrast-warning" role="status" hidden>Низкий контраст: проверьте читаемость текста на выбранном фоне.</p>
+            </div>
+            <div class="palette-note"><span>✦</span> Палитра мгновенно применяется к обоим макетам и итоговому брендбуку.</div>
+          </div>
+        </div>
+        <div class="section-footer"><span>03 / ЦВЕТОВОЙ КОД</span><button class="text-link" data-next="type" type="button">К типографике <b>→</b></button></div>
+      </section>
+
+      <!-- 04 TYPOGRAPHY -->
+      <section class="page-section" id="type" aria-labelledby="type-title" hidden>
+        <div class="section-heading"><div><div class="eyebrow">ГРАНЬ 04 <span>/</span> ТИПОГРАФИКА</div><h2 id="type-title">Буквенная <em>колода.</em></h2><p>Две гарнитуры — два характера. Выберите голос, которым будет говорить ваш клуб.</p></div><div class="section-index">04<span> / 06</span></div></div>
+        <div class="font-deck" id="font-deck">
+          <button class="font-card chosen" data-font="oswald" type="button" aria-pressed="true"><span class="playing-card-corner">A♠</span><span class="font-card-label">THE DISPLAY / 01</span><span class="font-sample oswald-sample">АГ</span><b>Oswald</b><small>Заголовки · Афиши · Акценты</small><span class="font-card-bottom">КИРИЛЛИЦА / 123456</span></button>
+          <button class="font-card" data-font="manrope" type="button" aria-pressed="false"><span class="playing-card-corner">A♣</span><span class="font-card-label">THE TEXT / 02</span><span class="font-sample manrope-sample">Аа</span><b>Manrope</b><small>Текст · Интерфейс · Описания</small><span class="font-card-bottom">КИРИЛЛИЦА / 123456</span></button>
+        </div>
+        <div class="type-controls panel">
+          <div class="type-controls-title"><span class="eyebrow">НАСТРОЙКА НАБОРА</span><span class="muted-note">LIVE PREVIEW</span></div>
+          <label class="field-label" for="preview-text">Текст для предпросмотра</label>
+          <input class="text-input" id="preview-text" type="text" maxlength="100" value="Каждый вечер — новая партия">
+          <div class="range-row"><label class="field-label" for="font-size">Размер шрифта <output id="font-size-output">48 px</output></label><input id="font-size" type="range" min="24" max="72" step="1" value="48"></div>
+          <div class="range-row"><label class="field-label" for="font-weight">Насыщенность <output id="font-weight-output">600</output></label><input id="font-weight" type="range" min="400" max="800" step="100" value="600"></div>
+          <div class="type-live-preview" id="type-live-preview">Каждый вечер — новая партия</div>
+          <div class="cyrillic-specimen"><span>Аа Бб Вв Гг Дд Ее Ёё Жж Зз Ии Йй Кк Лл Мм Нн</span><span>0123456789 / !?&%₽</span></div>
+        </div>
+        <div class="section-footer"><span>04 / ГОЛОС БРЕНДА</span><button class="text-link" data-next="table" type="button">К макетам <b>→</b></button></div>
+      </section>
+
+      <!-- 05 LAYOUTS -->
+      <section class="page-section" id="table" aria-labelledby="table-title" hidden>
+        <div class="section-heading"><div><div class="eyebrow">ГРАНЬ 05 <span>/</span> ПРИМЕНЕНИЕ</div><h2 id="table-title">Игровой <em>стол.</em></h2><p>Проверьте фирменную систему в деле. Все макеты синхронизированы с вашими настройками.</p></div><div class="section-index">05<span> / 06</span></div></div>
+        <div class="layout-toolbar"><div><span class="eyebrow">ВАРИАНТ КОМПОЗИЦИИ</span><p>Переключите расположение элементов на обоих макетах.</p></div><div class="segmented-control"><button class="layout-choice active" data-layout="classic" type="button" aria-pressed="true">01 / Классика</button><button class="layout-choice" data-layout="experimental" type="button" aria-pressed="false">02 / Эксперимент</button></div></div>
+        <div class="mockups-grid">
+          <div class="mockup-column"><div class="mockup-heading"><span>01 / POSTER</span><small>АФИША КЛУБА · 420 × 594</small></div><div class="poster-frame"><div class="brand-poster" id="poster-preview"></div></div></div>
+          <div class="mockup-column"><div class="mockup-heading"><span>02 / SOCIAL CARD</span><small>СОЦИАЛЬНЫЕ СЕТИ · 1080 × 1080</small></div><div class="social-frame"><div class="brand-social" id="social-preview"></div></div></div>
+        </div>
+        <div class="mockup-tip"><span>✦</span> Название, слоган, символ, цвет и шрифт берутся из ваших настроек. Смените их в соответствующих разделах.</div>
+        <div class="section-footer"><span>05 / ФИРМЕННЫЕ НОСИТЕЛИ</span><button class="text-link" data-next="final" type="button">Завершить партию <b>→</b></button></div>
+      </section>
+
+      <!-- 06 FINAL -->
+      <section class="page-section final-section" id="final" aria-labelledby="final-title" hidden>
+        <div class="section-heading no-print"><div><div class="eyebrow">ГРАНЬ 06 <span>/</span> РЕЗУЛЬТАТ</div><h2 id="final-title">Партия <em>завершена.</em></h2><p>Ваш фирменный стиль готов. Проверьте собранную систему и сохраните брендбук.</p></div><div class="section-index">06<span> / 06</span></div></div>
+        <div class="brandbook-document" id="brandbook-document">
+          <div class="brandbook-cover"><div class="brandbook-cover-top"><span>THE SIXTH SIDE</span><span>BRAND BOOK / 2026</span></div><div id="final-logo" class="brandbook-emblem"></div><div class="brandbook-cover-title"><span class="eyebrow">PRIVATE BOARD GAME CLUB</span><h2 id="final-name">ШЕСТАЯ ГРАНЬ</h2><p id="final-slogan">ТВОЙ ХОД. ТВОИ ПРАВИЛА.</p></div><div class="brandbook-cover-bottom"><span>IDENTITY GUIDELINES</span><span>№ 006 <b>✦</b></span></div></div>
+          <div class="brandbook-block brandbook-profile"><div class="document-kicker">01 / BRAND PASSPORT</div><div class="brandbook-profile-grid"><div><h3>Характер<br><em>игры.</em></h3><p id="final-goal">Объединять людей за игровым столом</p></div><div class="profile-facts"><div><small>ПОЗИЦИОНИРОВАНИЕ</small><p>PRIVATE BOARD GAME CLUB</p></div><div><small>ЦЕЛЕВАЯ АУДИТОРИЯ</small><p id="final-audience">Любители настольных игр</p></div><div><small>ХАРАКТЕР</small><p id="final-character">Загадочный, дерзкий, интеллектуальный</p></div></div></div></div>
+          <div class="brandbook-block brandbook-identity"><div class="document-kicker">02 / VISUAL IDENTITY</div><div class="identity-summary"><div><h3>Знак<br><em>клуба.</em></h3><div id="final-logo-small" class="final-logo-small"></div></div><div class="final-palette"><h3>Цветовая<br><em>система.</em></h3><div class="final-swatches" id="final-swatches"></div><p id="final-palette-name">Полночь</p></div></div></div>
+          <div class="brandbook-block brandbook-type"><div class="document-kicker">03 / TYPOGRAPHY</div><div class="final-type-head"><div><h3>Голос<br><em>бренда.</em></h3><p id="final-font-name">Oswald</p></div><div class="final-type-sample" id="final-type-sample">Каждый вечер — новая партия</div></div><div class="type-specs"><span>РАЗМЕР / <b id="final-font-size">48 PX</b></span><span>НАСЫЩЕННОСТЬ / <b id="final-font-weight">600</b></span><span>НАБОР / КИРИЛЛИЦА + LATIN</span></div></div>
+          <div class="brandbook-block brandbook-applications"><div class="document-kicker">04 / APPLICATIONS</div><h3>В игре<br><em>и в жизни.</em></h3><div class="final-mockups"><div class="final-poster-frame"><div id="final-poster" class="brand-poster"></div></div><div class="final-social-frame"><div id="final-social" class="brand-social"></div></div></div><p class="final-layout-label">КОМПОЗИЦИЯ / <b id="final-layout-name">Классическая</b></p></div>
+          <div class="brandbook-endline"><span>THE SIXTH SIDE / YOUR MOVE, YOUR RULES</span><span>ПАРТИЯ № 006 <b>✦</b></span></div>
+        </div>
+        <div class="final-actions no-print"><button class="button button-primary button-large" id="print-button" type="button">Печать / PDF <span>↗</span></button><button class="button button-outline" data-next="home" type="button">↶ Вернуться к кубику</button><p>В диалоге печати выберите «Сохранить как PDF». Печатная версия содержит только готовый брендбук.</p></div>
+      </section>
+      <footer class="app-footer no-print"><span>© THE SIXTH SIDE · BRAND CONSTRUCTOR</span><span>DESIGNED TO PLAY <b>✦</b></span></footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <noscript><div class="noscript-note">Для работы интерактивного брендбука необходимо включить JavaScript.</div></noscript>
+</body>
+</html>
